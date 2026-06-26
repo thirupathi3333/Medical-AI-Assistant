@@ -1,0 +1,27 @@
+Doctor: Good morning. What brings you here today?
+
+Patient: Hello doctor. I have been having fever for the last four days.
+
+Doctor: Is it high fever?
+
+Patient: Yes around 101°F.
+
+Doctor: Anything else?
+
+Patient: I also have headache, body pains and dry cough.
+
+Doctor: Do you have breathing difficulty?
+
+Patient: Slightly while climbing stairs.
+
+Doctor: Any previous illnesses?
+
+Patient: I have diabetes.
+
+Doctor: Are you taking any medicines?
+
+Patient: Metformin.
+
+Doctor: Any allergies?
+
+Patient: No.
