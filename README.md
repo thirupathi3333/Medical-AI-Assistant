@@ -175,4 +175,5 @@ MBA in Business Analytics
 
 Aspiring AI Engineer
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/thirupathi3333
+
